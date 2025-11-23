@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/firstpage"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            android:background="#F4A623"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:navigationIcon="@drawable/baseline_arrow_back_24"
+            app:navigationIconTint="#443627"
+            app:title="Math Rush"
+            app:titleCentered="true"
+            app:titleTextColor="#443627"/>
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+
+        <!-- <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:fitsSystemWindows="true"
+            android:background="#F4A623"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:navigationIcon="@drawable/baseline_arrow_back_24"
+            app:navigationIconTint="?attr/colorOnPrimary"
+            app:title="Math Game"
+            app:titleTextColor="?attr/colorOnPrimary"
+            app:contentInsetStart="16dp"
+            app:contentInsetEnd="16dp" />  -->
+            <!--android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorPrimary"
+            android:paddingTop="20dp"
+            android:paddingBottom="18dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:navigationIcon="@drawable/baseline_arrow_back_24"
+            app:navigationIconTint="?attr/colorOnPrimary"
+            app:title="Math Game"
+            app:titleTextColor="?attr/colorOnPrimary" /> -->
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAdd"
+            android:layout_width="250dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="80dp"
+            android:gravity="center"
+            android:text="Addition"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#8CC152"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSub"
+            android:layout_width="250dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Subtraction"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#6DBEC6"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonMulti"
+            android:layout_width="250dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Multiplication"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#F06A3E"/>
+
+
+</LinearLayout>
